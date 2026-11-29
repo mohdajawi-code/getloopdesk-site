@@ -353,3 +353,37 @@ html.lang-ar .arca .hero:after{background:linear-gradient(270deg,rgba(13,17,40,.
   .mira .hero:after,html.lang-ar .mira .hero:after{background:linear-gradient(0deg,rgba(30,17,6,.92),rgba(30,17,6,.6) 55%,rgba(30,17,6,.3))}
 }
 @media (max-width:520px){.agrid{grid-template-columns:1fr}}
+/* home sample messages: one card per app, aligned */
+.notes .strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;max-width:1200px;margin:0 auto;padding:40px max(20px,env(safe-area-inset-left)) 20px;overflow:visible}
+.notes .note{width:auto;display:grid;grid-template-rows:1fr auto;gap:14px}
+.chat-card{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 14px 40px rgba(23,59,53,.10)}
+.chat-top{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #EEE}
+.chat-top .ava{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;color:#fff;background:var(--ink)}
+.chat-top .who{flex:1;min-width:0;font-weight:700;font-size:14px;line-height:1.25}
+.chat-top .who small{display:block;font-weight:500;font-size:12px;color:var(--muted)}
+.chat-top .plat{flex:none;width:26px;height:26px;display:grid;place-items:center;border-radius:8px;color:#fff}
+.chat-top .plat svg{width:16px;height:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.chat-body{flex:1;padding:16px 14px 18px;display:flex;align-items:flex-start}
+.bubble{position:relative;max-width:92%;font-size:15px;line-height:1.45;padding:10px 12px 18px;border-radius:16px;color:#111}
+.bubble .tm{position:absolute;right:10px;bottom:4px;font-style:normal;font-size:11px;opacity:.55}
+html.lang-ar .bubble .tm{right:auto;left:10px}
+/* WhatsApp */
+.ch-wa .chat-top{background:#075E54;color:#fff;border-bottom:0}
+.ch-wa .chat-top .who small{color:rgba(255,255,255,.75)}
+.ch-wa .chat-top .ava{background:#25D366}
+.ch-wa .chat-top .plat{background:#25D366}
+.ch-wa .chat-body{background:#ECE5DD}
+.ch-wa .bubble{background:#fff;border-top-left-radius:4px;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+html.lang-ar .ch-wa .bubble{border-top-left-radius:16px;border-top-right-radius:4px}
+/* Instagram */
+.ch-ig .chat-top .ava{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF);box-shadow:0 0 0 2px #fff,0 0 0 3.5px #DD2A7B}
+.ch-ig .chat-top .plat{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)}
+.ch-ig .bubble{background:#EFEFEF;border-radius:22px;padding:11px 14px 19px}
+/* Facebook Messenger */
+.ch-fb .chat-top .ava{background:#0866FF}
+.ch-fb .chat-top .plat{background:#0866FF}
+.ch-fb .bubble{background:#F0F2F5;border-radius:18px;border-bottom-left-radius:6px}
+html.lang-ar .ch-fb .bubble{border-bottom-left-radius:18px;border-bottom-right-radius:6px}
+@media (max-width:900px){.notes .strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.notes .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:20px;scroll-padding-inline:20px}.notes .note{flex:none;width:82%;scroll-snap-align:start}}

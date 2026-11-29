@@ -217,6 +217,8 @@
   var HELLO={
     salon:{en:"Hi Loopdesk, I'd like to know more about Romy for my beauty centre.",ar:'مرحبًا Loopdesk، أودّ أن أعرف المزيد عن رومي لمركز التجميل.'},
     dental:{en:"Hi Loopdesk, I'd like to know more about Sinan for my dental clinic.",ar:'مرحبًا Loopdesk، أودّ أن أعرف المزيد عن سنان لعيادة الأسنان.'},
+    retail:{en:"Hi Loopdesk, I'd like to know more about Mira for my shop.",ar:'مرحبًا Loopdesk، أودّ أن أعرف المزيد عن ميرا لمتجري.'},
+    arca:{en:"Hi Loopdesk, I'd like to know more about Arca for moving our data.",ar:'مرحبًا Loopdesk، أودّ أن أعرف المزيد عن آركا لنقل بياناتنا.'},
     any:{en:"Hi Loopdesk, I'd like to know more.",ar:'مرحبًا Loopdesk، أودّ أن أعرف المزيد.'}
   };
   function links(){

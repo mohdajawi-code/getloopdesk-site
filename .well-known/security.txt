@@ -1,0 +1,4 @@
+Contact: mailto:mohammed@getloopdesk.com
+Expires: 2027-12-31T00:00:00Z
+Preferred-Languages: en, ar
+Canonical: https://getloopdesk.com/.well-known/security.txt
